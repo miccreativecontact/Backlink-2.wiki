@@ -1,0 +1,2 @@
+Để thu hút khách hàng, quảng cáo Facebook cần nổi bật và lôi cuốn, đặc biệt qua hình ảnh và video bắt mắt. Từ bố cục, màu sắc đến thiết kế, tất cả đều cần khơi gợi hành động từ người xem. Cùng [MIC Creative](https://miccreative.vn/) khám phá [cách thiết kế hình ảnh và video quảng cáo Facebook](https://miccreative.vn/cach-thiet-ke-hinh-anh-va-video-quang-cao-facebook/) sao cho thu hút khách hàng nhé!
+https://miccreative.vn/cach-thiet-ke-hinh-anh-va-video-quang-cao-facebook/
