@@ -1,0 +1,3 @@
+
+Để chạy quảng cáo Facebook hiệu quả tại nước ngoài, bạn cần nắm rõ thị trường mục tiêu, đối thủ và đối tượng khách hàng. Tối ưu hóa hình ảnh và video là yếu tố quan trọng không thể bỏ qua. Trong bài viết này [MIC Creative](https://miccreative.vn/chay-quang-cao-facebook-o-nuoc-ngoai/) sẽ chia sẻ kiến thức cho bạn về [cách chạy quảng cáo Facebook ở nước ngoài](https://miccreative.vn/chay-quang-cao-facebook-o-nuoc-ngoai/) hiệu quả nhất
+https://miccreative.vn/chay-quang-cao-facebook-o-nuoc-ngoai/
