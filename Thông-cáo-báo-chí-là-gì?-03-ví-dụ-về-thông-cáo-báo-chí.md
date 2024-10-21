@@ -1,0 +1,2 @@
+Bạn đã bao giờ tự hỏi những văn bản “chính thức” từ các doanh nghiệp, tổ chức được gọi là gì chưa? Đó chính là thông cáo báo chí – cầu nối quan trọng giữa doanh nghiệp, truyền thông và công chúng. Cùng [MIC Creative](https://miccreative.vn/) khám phá ngay [thông cáo báo chí là gì](https://miccreative.vn/thong-cao-bao-chi-la-gi/) qua 3 ví dụ điển hình trong bài viết dưới đây!
+https://miccreative.vn/thong-cao-bao-chi-la-gi/
