@@ -1,0 +1,2 @@
+Hóa đơn Google Ads không chỉ quan trọng cho giao dịch mà còn cho thuế và kế toán. Tuy nhiên, nhiều người gặp khó trong việc tìm và tải hóa đơn. [MIC Creative](https://miccreative.vn/) sẽ hướng dẫn bạn chi tiết cách lấy [hóa đơn Google Ads](https://miccreative.vn/hoa-don-google-ads/) và giải đáp các thắc mắc liên quan.
+https://miccreative.vn/hoa-don-google-ads/
