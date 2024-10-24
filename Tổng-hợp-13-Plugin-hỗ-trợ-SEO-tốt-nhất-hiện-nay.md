@@ -1,0 +1,2 @@
+Để Website của bạn cạnh tranh hiệu quả trên thị trường, SEO là yếu tố không thể thiếu. Tuy nhiên, SEO bao gồm nhiều công việc phức tạp như nghiên cứu từ khóa, xây dựng liên kết, đi link... đòi hỏi nhiều thời gian và nhân lực. Để giúp các doanh nghiệp tối ưu hoạt động SEO, [MIC Creative](https://miccreative.vn/) sẽ giải đáp câu hỏi mà nhiều SEOer quan tâm: "[Plugin SEO nào tốt nhất hiện nay](https://miccreative.vn/plugin-ho-tro-seo-tot-nhat/)?"
+https://miccreative.vn/plugin-ho-tro-seo-tot-nhat/
