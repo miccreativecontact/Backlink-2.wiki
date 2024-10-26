@@ -1,0 +1,2 @@
+Google Panda – thuật toán 'khét tiếng' của Google, từng khiến hàng loạt website tụt hạng chỉ sau một đêm. Vậy [Google Panda là gì](https://miccreative.vn/google-panda-la-gi/) và vì sao nó lại 'trừng phạt' mạnh tay đến vậy? Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá mọi góc nhìn về Google Panda trong bài viết này!
+https://miccreative.vn/google-panda-la-gi/
