@@ -1,0 +1,2 @@
+Nội dung là yếu tố quan trọng nhất để làm cho Website của bạn hấp dẫn hơn đối với khách hàng. Trong bài viết này, [MIC Creative](https://miccreative.vn/) sẽ hướng dẫn bạn [cách đăng bài lên Website](https://miccreative.vn/cach-dang-bai-tren-website/), kèm theo những mẹo giúp tối ưu hóa hiệu quả đăng bài.
+https://miccreative.vn/cach-dang-bai-tren-website/
